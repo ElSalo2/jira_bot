@@ -1,0 +1,22 @@
+# Секреты и сессии (не коммитить)
+.env
+.env.local
+jira_cookies.json
+
+# Локальные данные бэклога (по желанию положите свой backlog.csv рядом со скриптами)
+backlog.csv
+backlog.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env.venv
+
+# Скриншоты при ошибках Playwright
+*.png
+
+# Большие сохранённые страницы Confluence (локальный экспорт)
+*Confluence*.html
+*Confluence*_files/
